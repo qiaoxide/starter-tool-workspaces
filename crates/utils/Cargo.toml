@@ -1,0 +1,21 @@
+[package]
+name = "utils"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Common utilities for the workspace"
+
+[dependencies]
+# 使用工作空间依赖
+serde.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true
+
+[features]
+default = []
+extra = []   # 额外的工具功能

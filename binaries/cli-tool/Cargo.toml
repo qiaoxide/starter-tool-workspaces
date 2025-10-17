@@ -1,0 +1,16 @@
+[package]
+name = "cli-tool"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Command-line interface tool"
+
+
+[dependencies]
+core = { path = "../../crates/core" }
+utils = { path = "../../crates/utils" }
+
+[[bin]]
+name = "cli-tool"
+path = "src/main.rs"
